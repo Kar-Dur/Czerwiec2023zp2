@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="20dp"
+    android:background="#FFFFFF">
+
+    <TextView
+        android:id="@+id/txtNaglowek"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Właściwości czcionki"
+        android:textSize="30sp"
+        android:textStyle="bold"
+        android:textColor="#FFFFFF"
+        android:background="#558B2F"
+        android:padding="10dp" />
+
+    <TextView
+        android:id="@+id/txtRozmiar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Rozmiar: 20"
+        android:textSize="20sp"
+        android:textColor="#000000"
+        android:layout_marginTop="25dp" />
+
+    <SeekBar
+        android:id="@+id/suwak"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:max="40"
+        android:progress="20"
+        android:progressTint="#2196F3"
+        android:thumbTint="#2196F3" />
+
+    <TextView
+        android:id="@+id/txtCytat"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Dzień dobry"
+        android:textSize="20sp"
+        android:textColor="#000000"
+        android:gravity="start"
+        android:layout_marginTop="25dp" />
+
+    <androidx.appcompat.widget.AppCompatButton
+        android:id="@+id/btnNastepny"
+        android:layout_width="120dp"
+        android:layout_height="60dp"
+        android:layout_marginTop="2dp"
+        android:layout_gravity="center_horizontal"
+        android:text=">>"
+        android:textSize="70px"
+        android:textStyle="bold"
+        android:textColor="#FFFFFF"
+        android:background="#558B2F"
+        android:gravity="center" />
+
+</LinearLayout>

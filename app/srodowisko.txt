@@ -1,0 +1,2 @@
+Android Studio
+Emulator: Pixel 3a, Android 10 (API 29)
